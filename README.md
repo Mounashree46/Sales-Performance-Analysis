@@ -1,87 +1,117 @@
-# Sales Performance Analysis Dashboard
+# Sales Performance Analysis Dashboard 📊
 
-## 📊 Project Overview
-Comprehensive sales analysis of 1,500 transactions across 5 regions and 7 product categories (2023-2025).
-Built entirely using **Excel** with PivotTables, PivotCharts, and advanced formulas.
+## 📌 Project Overview
+
+This project focuses on analyzing 1,500 sales transactions recorded between January 2023 and June 2025 across 5 regions and 7 product categories.
+
+I used Microsoft Excel to clean the data, perform sales analysis, identify important business trends, and create an interactive dashboard to present the findings.
+
+The main goal was to understand sales performance across different regions, products, and salespeople.
 
 ## 🎯 Key Insights
 
-| Metric | Value |
-|--------|-------|
+Here are some of the key findings from the analysis:
+
+| Metric | Result |
+|---|---:|
 | **Total Revenue** | $4.7M |
 | **Total Transactions** | 1,500 |
-| **Avg Order Value** | $3,151.93 |
-| **Top Region** | North ($1.05M) |
+| **Average Order Value** | $3,151.93 |
+| **Top Performing Region** | North ($1.05M) |
 | **Top Salesperson** | Bob ($856K) |
-| **Best Product** | Tablets (2,577 units) |
+| **Best-Selling Product** | Tablets (2,577 units) |
 
-## 📈 Analysis Performed
+## 🔍 Work Performed
 
-### Data Cleaning
-- ✅ Identified 370 NULL values in Promotion column
-- ✅ Cleaned data using Find & Replace (replaced with "NONE")
-- ✅ Validated data quality before analysis
+### 1. Data Cleaning
+Before starting the analysis, I checked the dataset and handled missing values.
 
-### Exploratory Data Analysis
-- ✅ Sorting by revenue, quantity, and salesperson
-- ✅ Filtering by region and product category
-- ✅ Identifying top/bottom performers
+- Identified 370 blank values in the Promotion column.
+- Used Find & Replace to replace blank values with "NONE".
+- Checked the dataset for data quality issues before proceeding.
 
-### Calculations & Summaries
-- ✅ Revenue by Region: `=SUMIF()`
-- ✅ Quantity by Product: `=SUMIF()`
-- ✅ Sales by Salesperson: `=SUMIF()`
-- ✅ Conditional formatting for visual highlights
+### 2. Exploratory Data Analysis (EDA)
 
-### Visualization
-- ✅ PivotTable #1: Revenue by Region & Product
-- ✅ PivotTable #2: Quantity by Product & Region
-- ✅ PivotTable #3: Revenue by Salesperson
-- ✅ PivotCharts: Column charts & Stacked columns
-- ✅ KPI Cards: Professional dashboard design
+Explored the dataset to understand sales patterns and performance.
 
-## 🛠️ Excel Skills Demonstrated
+- Sorted data based on revenue, quantity, and salesperson.
+- Filtered records by region and product category.
+- Identified top-performing and low-performing regions, products, and salespeople.
 
-- **Formulas:** SUM, AVERAGE, COUNT, SUMIF, COUNTIF, AVERAGEIF, IF, COUNTBLANK
-- **Data Cleaning:** TRIM, finding NULL values, Find & Replace
-- **PivotTables:** Grouping data, multi-dimensional analysis
-- **PivotCharts:** Creating visual representations
-- **Conditional Formatting:** Color scales, data bars, highlighting
-- **Dashboard Design:** KPI cards, professional styling
-- **Cross-sheet Formulas:** Referencing data across sheets
+### 3. Data Analysis & Calculations
+
+Used Excel formulas to calculate and summarize important metrics.
+
+- `SUMIF()` – Revenue by region, quantity by product, and sales by salesperson.
+- Used conditional formatting to highlight important values and performance differences.
+- Created summaries to compare sales across different categories.
+
+### 4. Dashboard & Visualization
+
+Created PivotTables and PivotCharts to make the analysis easier to understand.
+
+- **PivotTable 1:** Revenue by Region and Product.
+- **PivotTable 2:** Quantity by Product and Region.
+- **PivotTable 3:** Revenue by Salesperson.
+- **PivotCharts:** Column charts and stacked column charts.
+- **KPI Cards:** Displayed key business metrics in a single dashboard.
+
+## 🛠️ Excel Skills Practised
+
+Through this project, I got hands-on experience with:
+
+- **Excel Formulas:** SUM, AVERAGE, COUNT, SUMIF, COUNTIF, AVERAGEIF, IF, COUNTBLANK.
+- **Data Cleaning:** TRIM, identifying blank values, Find & Replace.
+- **PivotTables:** Summarizing and analyzing data across multiple dimensions.
+- **PivotCharts:** Presenting data through charts and visualizations.
+- **Conditional Formatting:** Color scales, data bars, and highlighting important values.
+- **Dashboard Design:** Creating KPI cards and organizing visuals.
+- **Cross-Sheet Formulas:** Referencing and calculating data across different worksheets.
 
 ## 💡 Business Recommendations
 
-1. **North Region Success:** Analyze why North region outperforms others
-2. **Tablet Dominance:** Increase inventory for tablets (top seller)
-3. **Bob's Strategy:** Document Bob's sales techniques for team training
-4. **Underperformers:** Diana needs support (lowest sales)
-5. **Product Mix:** Investigate why Phones have lowest sales
+Based on the analysis, here are some possible actions businesses could consider:
 
-## 🎓 Learning Outcomes
+1. **Focus on the North Region:** Understand what is driving its strong sales performance and apply successful strategies to other regions.
+2. **Monitor Tablet Demand:** Tablets have the highest sales quantity, so inventory planning should consider their demand.
+3. **Learn from Top Performers:** Study Bob's sales performance and identify practices that could help the rest of the team.
+4. **Support Low Performers:** Identify the challenges faced by Diana and provide appropriate support or training.
+5. **Review Phone Sales:** Investigate why phones have the lowest sales performance and explore ways to improve them.
 
-This project demonstrates entry-level Data Analyst capabilities:
-- Understanding data structure and relationships
-- Data quality assessment and cleaning
-- Creating summaries and visualizations
-- Telling data-driven stories
-- Building professional dashboards
+## 🎓 What I Learned
 
-## 📊 Tools Used
-- **Excel:** PivotTables, PivotCharts, Formulas, Conditional Formatting
-- **Skills:** Data Analysis, Data Visualization, Dashboard Design
+Working on this project helped me gain practical experience in:
 
-## 🔄 How to Use This File
+- Cleaning and preparing raw data for analysis.
+- Using Excel formulas to calculate business metrics.
+- Analyzing sales performance across different dimensions.
+- Creating PivotTables and PivotCharts.
+- Identifying trends and patterns from data.
+- Presenting findings through a structured dashboard.
+- Converting analysis results into meaningful business recommendations.
 
-1. Open `Sales Performance Analysis.xlsx` in Microsoft Excel
-2. Navigate to the "Dashboard" sheet for the complete analysis
-3. Use filters and slicers in PivotTables to explore data
-4. All formulas are cross-sheet references (Sheet1 is source data)
+## 💻 Tools Used
 
-## 📧 Contact
-Feel free to reach out for questions about this analysis or data analyst inquiries!
+- **Microsoft Excel:** Data cleaning, formulas, PivotTables, PivotCharts, and dashboard creation.
+- **Key Skills:** Data Analysis, Exploratory Data Analysis, Data Visualization, and Dashboard Design.
+
+## 🚀 How to Explore the Project
+
+1. Download `Sales Performance Analysis.xlsx`.
+2. Open the file using Microsoft Excel.
+3. Navigate to the **Dashboard** sheet to view the overall analysis.
+4. Use the available filters and slicers to explore the sales data.
+5. Check the other worksheets to understand the calculations and analysis.
+
+## 💬 Feedback
+
+This project is another step in my journey towards becoming a Data Analyst.
+
+It gave me an opportunity to apply my Excel knowledge to a sales dataset and understand how data can be used to identify business trends and support better decisions.
+
+I'm looking forward to learning more, working on new projects, and improving my analytical skills. Suggestions and feedback are always welcome!
 
 ---
 
-*Last Updated: August 2026*
-*Analysis Period: January 2023 - June 2025*
+**Last Updated:** August 2026  
+**Analysis Period:** January 2023 – June 2025
